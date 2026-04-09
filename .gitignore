@@ -1,0 +1,29 @@
+# Node
+node_modules/
+
+# Build output
+out/
+dist/
+
+# VSIX package
+*.vsix
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# TypeScript
+*.tsbuildinfo
+
+# Env files
+.env
+

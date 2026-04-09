@@ -1,0 +1,41 @@
+{
+  "name": "bugsense",
+  "displayName": "BugSense",
+  "description": "Select an error in the editor and get an explanation from local Ollama",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "bugsense.explainError",
+        "title": "BugSense: Explain Selected Error"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "bugsense.explainError",
+        "key": "ctrl+alt+b",
+        "mac": "cmd+alt+b",
+        "when": "editorTextFocus && editorHasSelection"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -watch -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.130",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.0.0"
+  }
+}
